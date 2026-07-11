@@ -1,0 +1,29 @@
+# ============================================================
+# Synthetic Dataset Generator — Python Dependencies
+# ============================================================
+#
+# STEP 1 — Install PyTorch with CUDA (NVIDIA GPU users only):
+#
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#
+# STEP 2 — Install everything else:
+#
+#   pip install -r requirements.txt
+#
+# No GPU? Skip Step 1. The pipeline auto-detects CPU and runs without CUDA.
+# ============================================================
+
+diffusers>=0.21.0
+transformers>=4.40.0
+accelerate
+rembg
+onnxruntime
+opencv-python
+albumentations
+numpy<2.0.0
+pillow
+tqdm
+huggingface_hub
+gradio
+scipy
+mujoco

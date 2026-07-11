@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model weights (~4 GB — re-downloaded automatically on first run)
+models/
+
+# Generated data — these are build artifacts, not source
+data/isolated/
+data/generated_views/
+data/yolo_dataset/
+
+# Keep raw input images and backgrounds in source control
+!data/raw/
+!data/backgrounds/
+
+# HuggingFace cache (if it ends up here)
+.cache/
+
+# Editor / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
